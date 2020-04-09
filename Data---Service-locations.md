@@ -1,4 +1,4 @@
-BLM-Mineral Resources updated 4/6/2020
+BLM-Mineral Resources data updated 4/6/2020
 
 Purpose: Add WSA Land Assessment and Silica Industrial Mineral feature layers
 
