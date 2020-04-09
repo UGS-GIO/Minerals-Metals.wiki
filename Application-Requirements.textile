@@ -1,0 +1,42 @@
+<b>Template:</b>
+Calcite (UGS's current, full-screen web mapping application user interface)
+
+<b>Project Timing:</b>
+What time does this project need completed by?
+-End of FY20 (@arupke, update as needed)
+
+<b>Project Charge Code:</b>
+1)What is the charge code?
+-UMI2
+
+2)How many hours can Web Services charge to it?
+-TBD
+
+<b>Project Scope:</b>
+1) What data layer(s) do you want? (point/polygon/line/raster)
+-Industrial Mineral Resource Potential (Silica, Limestone, Gypsum, Dolomite, Bentonite)
+-Mining Districts
+-WSA Mineral Land Assessment
+-Land Ownership
+
+2) What do you want the popups to look like?
+-Industrial Mineral Resource Potential (Title: <resource> Potential; Content: Age, Unit Name, Link to Layer Information (pdf))
+-Mining Districts (Title: <place> Mining District; Commodity, Productive, Link to District Report (pdf))
+-WSA Mineral Land Assessment (Title: U.S. Bureau of Mines Wilderness Study Area (WSA) Mineral Land Assessment; Content: WSA, Link to WSA (pdf))
+-Land Ownership (Only show in legend)
+
+3) What attributes do you want shown in the popups?
+-Will be covered in Martha's DB Design Wiki (wiki or something of Martha's choosing)
+
+4) What layers do you want on by default?
+-Land Ownership
+-Mining Districts
+
+5) What kind of search functionality do you need (if any)?
+-N/A
+
+6) Please outline any other functionality you require in this document:
+-(@arupke, update as needed)
+
+<b>Begin creating content for "About Panel" <a href="https://github.com/UGS-GIO/BLM-Minerals/wiki/About-Panel-(for-review)" target="_blank">here</a></b>
+
