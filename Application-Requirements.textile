@@ -19,12 +19,18 @@ What time does this project need completed by?
 -Mining Districts
 -WSA Mineral Land Assessment
 -Land Ownership
+-Canadian NI Reports (new July '21)
+-UMOS (new July '21)
+-Critical Minerals (new July '21)
 
 2) What do you want the popups to look like?
 -Industrial Mineral Resource Potential (Title: <resource> Potential; Content: Age, Unit Name, Link to Layer Information (pdf))
 -Mining Districts (Title: <place> Mining District; Commodity, Productive, Link to District Report (pdf))
 -WSA Mineral Land Assessment (Title: U.S. Bureau of Mines Wilderness Study Area (WSA) Mineral Land Assessment; Content: WSA, Link to WSA (pdf))
 -Land Ownership (Only show in legend)
+-Canadian NI Reports (tbd - see older, live app)
+-UMOS (tbd - see older, live app)
+-Critical Minerals (tbd - see older, live app)
 
 3) What attributes do you want shown in the popups?
 -Will be covered in Martha's DB Design Wiki (wiki or something of Martha's choosing)
