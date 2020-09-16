@@ -1,8 +1,11 @@
 # 1. Database Name - Data locations
 
 **Original data** from Energy Minerals is located at: M:\Shared drives\UGS_Energy Mineral\Webmap_MinResc
+
 **Reviewed GIS data** is located at: "M:\Shared drives\UGS_Shared\Web Services\Projects\BLM Mineral Resources\Mineral_Data.gdb"
+
 **Working map**: 
+
 **Final map**: Geology Server \html\apps\blm_mineral\mxd\MineralApp.mapx"
 
 # 2. Schema
