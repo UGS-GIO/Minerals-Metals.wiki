@@ -4,11 +4,17 @@
 
 **Reviewed GIS data** is located at: "M:\Shared drives\UGS_Shared\Web Services\Projects\BLM Mineral Resources\Mineral_Data.gdb"
 
-**Working map**: 
+**Working map**: M:\My Drive\2020\DatabaseManagement\BLM_MineralResources\Mineral_MetalApp
 
 **Final map**: Geology Server \html\apps\blm_mineral\mxd\MineralApp.mapx"
 
 # 2. Schema
+
+[Schema](https://docs.google.com/spreadsheets/d/1R1s47KeT7apR5DjM3FVx7adDdJ2Np3ovYj2jC1V8QKI/edit#gid=1615581383)
+
+Relationship classes: None
+Domains: None
+Subtypes: None
 
 
 # 3. Permissions
