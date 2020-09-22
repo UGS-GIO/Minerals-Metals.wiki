@@ -12,6 +12,8 @@
 
 [Schema](https://docs.google.com/spreadsheets/d/1R1s47KeT7apR5DjM3FVx7adDdJ2Np3ovYj2jC1V8QKI/edit#gid=1615581383)
 
+Popup information is available [here](https://docs.google.com/spreadsheets/d/189h6n02j71wFa2sF5DLwdhhWT6rtwBCZH76rQrNWVPA/edit#gid=0)
+
 Relationship classes: None
 
 Domains: None
