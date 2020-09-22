@@ -10,9 +10,9 @@
 
 # 2. Schema
 
-[Schema](https://docs.google.com/spreadsheets/d/1R1s47KeT7apR5DjM3FVx7adDdJ2Np3ovYj2jC1V8QKI/edit#gid=1615581383)
+Database schema is documented [here.](https://docs.google.com/spreadsheets/d/1R1s47KeT7apR5DjM3FVx7adDdJ2Np3ovYj2jC1V8QKI/edit#gid=1615581383)This file is a python-generated document of the field names, field types, coordinate systems, and data locations within the Final database for each feature class, table, and relationship class.
 
-Popup information is available [here](https://docs.google.com/spreadsheets/d/189h6n02j71wFa2sF5DLwdhhWT6rtwBCZH76rQrNWVPA/edit#gid=0)
+Feature classes and application-specific Fields to Search described in this [Google Sheet](https://docs.google.com/spreadsheets/d/189h6n02j71wFa2sF5DLwdhhWT6rtwBCZH76rQrNWVPA/edit#gid=0)
 
 Relationship classes: None
 
