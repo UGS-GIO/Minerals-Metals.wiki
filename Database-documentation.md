@@ -4,7 +4,7 @@
 
 **Reviewed GIS data** is located at: "M:\Shared drives\UGS_Shared\Web Services\Projects\BLM Mineral Resources\Mineral_Data.gdb"
 
-**Working map**: M:\My Drive\2020\DatabaseManagement\BLM_MineralResources\Mineral_MetalApp
+**Working map**: G:\My Drive\2021\DataMgmt\Metal_Minerals\Metal_Minerals
 
 **Final map**: Geology Server \html\apps\blm_mineral\mxd\MineralApp.mapx"
 
