@@ -14,6 +14,8 @@ Database schema is documented [here.](https://docs.google.com/spreadsheets/d/1R1
 
 Feature classes and application-specific Fields to Search described in this [Google Sheet](https://docs.google.com/spreadsheets/d/189h6n02j71wFa2sF5DLwdhhWT6rtwBCZH76rQrNWVPA/edit#gid=0)
 
+Once the data is given to web services we add a prod_value_symbol integer field. This field has values of 0,1,2, and 3. The values correspond to the Production field and are only used for symbology (symbol size varies by Production). 0-None (and undefined/unspecified values), 1-Small, 2-Medium, 3-Large
+
 Relationship classes: None
 
 Domains: None
