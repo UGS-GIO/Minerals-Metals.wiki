@@ -16,26 +16,12 @@ Feature classes and application-specific Fields to Search described in this [Goo
 
 I changed the following fields to Title case (they were all uppercase): Type, Production, Dep_Size, Mining District, County. I also converted abbreviations to full words for the webpopups (i.e. Type Ind. Min. was converted to Industrial Mineral). 
 
-Once the data is given to web services we added two fields. The first one is Prod_Value_symbol, an integer field that mimics the Production field. 
+Once the data is given to web services we added two fields. The first one added was Prod_Value_symbol, an integer field that mimics the Production field.
+The second field added - Type_Value_symbol, is an integer field that mimics the Type field. Where symbol label is not specified for Type_Value_symbol, we used the Type field value. See linked google doc for information about these two fields.
 
-Prod_Value_symbol           Production field value
-0                       None, UND (undefined) or Null
-1                             Small
-2                             Medium
-3                             Large
+https://docs.google.com/spreadsheets/d/1mJIx_yclLwMlTqrzM53cfnFXS2OCZylKVCjAWy5VvC0/edit?usp=sharing
 
 
-The second field added - Type_Value_symbol, an integer field that mimics the Type field. Where symbol label is not specified, we used the Type field value.
-
-Type_Value_Symbol               Type field Value                  Symbol label                  RGB value
-0                                None or Null                      Unspecified                   78,78,78
-1                                Energy                                                          255, 211, 127
-2                                Industrial Mineral                                              225, 225, 225
-3                                Industrial Mineral - Energy                                     214, 157, 188
-4                                Metal                                                           158, 215, 194
-5                                Metal - Energy                                                  158, 170, 215
-6                                Metal - Industrial Mineral                                      102, 153, 205
-7                                Metal - Industrial Mineral - Energy                             68, 101, 137
 
 
 Relationship classes: None
