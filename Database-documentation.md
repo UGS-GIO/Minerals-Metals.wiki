@@ -6,7 +6,7 @@
 
 **Working map**: G:\My Drive\2021\DataMgmt\Metal_Minerals\Metal_Minerals
 
-**Final map**: Geology Server \html\apps\blm_mineral\mxd\MineralApp.mapx"
+**Final map**: "\\168.180.168.181\geology\html\apps\blm_mineral\mxd\Metal_Minerals\Metal_Minerals.aprx""
 
 # 2. Schema
 
