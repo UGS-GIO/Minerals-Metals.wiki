@@ -14,8 +14,7 @@ Database schema is documented [here.](https://docs.google.com/spreadsheets/d/1R1
 
 Feature classes and application-specific Fields to Search described in this [Google Sheet](https://docs.google.com/spreadsheets/d/1aYDaH9TQ3r7e_d46qhRwcOL0ljJx8xdtRN1vr7vqZfg/edit#gid=0)
 
-I changed the following fields to Title case (they were all uppercase): Type, Production, Dep_Size,Ore_Minerals, Mining District, County. I also converted abbreviations to full words for the webpopups (i.e. Type Ind. Min. was converted to Industrial Mineral). 
-
+UMOS layer: I changed the following fields to Title case (they were all uppercase): Site_Name, Type, Production, Dep_Size, Ore_Minerals, Mining District, County. I also converted abbreviations to full words for the webpopups (i.e. Type Ind. Min. was converted to Industrial Mineral). 
 Once the data is given to web services we added two fields. The first one added was Prod_Value_symbol, an integer field that mimics the Production field.
 The second field added - Type_Value_symbol, is an integer field that mimics the Type field. Where symbol label is not specified for Type_Value_symbol, we used the Type field value. See linked google doc for information about these two fields.
 
