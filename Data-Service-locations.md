@@ -1,18 +1,11 @@
-Wetlands application data 
 
-Stored on ArcGIS Server: 
+Minerals-Metals application data
 
-https://webmaps.geology.utah.gov/arcgis/rest/services/Wetlands/Boundaries/MapServer
-https://webmaps.geology.utah.gov/arcgis/rest/services/Wetlands/Wetland_Condition/MapServer
-https://webmaps.geology.utah.gov/arcgis/rest/services/Wetlands/Wetland_Dependent_Species/MapServer
-https://webmaps.geology.utah.gov/arcgis/rest/services/Wetlands/Wetland_Landscape_Data/MapServer
-https://webmaps.geology.utah.gov/arcgis/rest/services/Wetlands/Wetland_Mapping/MapServer
-https://webmaps.geology.utah.gov/arcgis/rest/services/Wetlands/Wetland_Riparian/MapServer
+Feature Service (AGOL): https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Metal_Mineral_Resources_web_View/FeatureServer
 
 projection information: WGS 1984, wkid 3857
 
-Geoprocessing services for extracting data:
-https://webmaps.geology.utah.gov/arcgis/rest/services/Wetlands/WetlandExtractTask/GPServer
-https://webmaps.geology.utah.gov/arcgis/rest/services/Wetlands/WetlandsDownload/GPServer
+Feature Service (AGOL) - maintained by M. Cope: https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/CanadianFeb2020/FeatureServer
 
+It's a layer that was created for the Technical Reports viewer (https://geology.utah.gov/apps/reportviewer/index.html)
 
