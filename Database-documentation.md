@@ -3,7 +3,7 @@
 **Original data** from Energy Minerals is located at: M:\Shared drives\UGS_Energy Mineral\Webmap_MinResc or M:\Shared drives\UGS_Shared\Rupke
 
 
-**Working map**: G:\My Drive\2021\DataMgmt\Metal_Minerals\Metal_Minerals
+**Working map**: G:\My Drive\Projects\Metal_Minerals\workingmap
 
 **Final map**: "\\168.180.168.181\geology\html\apps\blm_mineral\mxd\Metal_Minerals\Metal_Minerals.aprx""
 
