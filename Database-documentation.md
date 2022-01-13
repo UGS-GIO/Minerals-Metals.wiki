@@ -1,7 +1,7 @@
 # 1. Database Name - Data locations
 
 **Original data** from Energy Minerals is located at: M:\Shared drives\UGS_Energy Mineral\Webmap_MinResc or M:\Shared drives\UGS_Shared\Rupke
-
+-Before adding new data to the web app, download the latest version of the data from AGOL and use that as your 'base' data
 
 **Working map**: G:\My Drive\Projects\Metal_Minerals\workingmap
 
@@ -27,6 +27,10 @@ Relationship classes: None
 Domains: None
 
 Subtypes: None
+
+Hosted feature service:
+
+
 
 
 # 3. Permissions
