@@ -2,7 +2,6 @@
 
 **Original data** from Energy Minerals is located at: M:\Shared drives\UGS_Energy Mineral\Webmap_MinResc or M:\Shared drives\UGS_Shared\Rupke
 
-**Reviewed GIS data** is located at: "M:\Shared drives\UGS_Shared\Web Services\Projects\BLM Mineral Resources\Mineral_Data.gdb"
 
 **Working map**: G:\My Drive\2021\DataMgmt\Metal_Minerals\Metal_Minerals
 
