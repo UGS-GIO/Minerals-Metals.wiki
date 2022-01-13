@@ -28,8 +28,6 @@ Domains: None
 
 Subtypes: None
 
-Hosted feature service:
-
 
 
 
