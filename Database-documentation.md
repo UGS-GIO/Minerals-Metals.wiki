@@ -20,9 +20,11 @@ The second field added - Type_Value_symbol, is an integer field that mimics the 
 https://docs.google.com/spreadsheets/d/1mJIx_yclLwMlTqrzM53cfnFXS2OCZylKVCjAWy5VvC0/edit?usp=sharing
 
 
-
+Attachments - the Mining Districts each have an attached PDF
 
 Relationship classes: Mining Districts related to miningdistrict_photos : District to Mining District - One to many, relationship ID 0
+
+Related data: the BLM WSA Mineral Land Assessment layer has a URL field that redirects to PDFs
 
 Domains: None
 
