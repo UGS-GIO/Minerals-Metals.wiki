@@ -22,7 +22,7 @@ https://docs.google.com/spreadsheets/d/1mJIx_yclLwMlTqrzM53cfnFXS2OCZylKVCjAWy5V
 
 
 
-Relationship classes: None
+Relationship classes: Mining Districts related to miningdistrict_photos : District to Mining District - One to many, relationship ID 0
 
 Domains: None
 
