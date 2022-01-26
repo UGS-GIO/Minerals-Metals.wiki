@@ -22,13 +22,15 @@ https://docs.google.com/spreadsheets/d/1mJIx_yclLwMlTqrzM53cfnFXS2OCZylKVCjAWy5V
 
 Attachments - the Mining Districts each have an attached PDF
 
-Relationship classes: Mining Districts related to miningdistrict_photos : District to Mining District - One to many, relationship ID 0
+Relationship classes: Mining Districts related to miningdistrict_photos : primary key: District to foreign key: mining_district - One to many, relationship ID 0 (the 0 indicates the order the relationships were built in the geodatabase. The next relationship built would have an ID of 1. Each time a relationship is rebuilt in the geodatabase, they MUST be built in the same exact order)
 
 Related data: the BLM WSA Mineral Land Assessment layer has a URL field that redirects to PDFs
 
 Domains: None
 
 Subtypes: None
+
+REST endpoint schema: https://lucid.app/lucidchart/38d2a2ec-ea52-4fa6-a73f-50033486a589/edit?viewport_loc=-734%2C-525%2C2763%2C1388%2C0_0&invitationId=inv_76115a74-e4b3-4377-b220-38c0e35accaf
 
 
 
