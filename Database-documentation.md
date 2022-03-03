@@ -11,7 +11,7 @@
 
 Database schema is documented [here.](https://docs.google.com/spreadsheets/d/1R1s47KeT7apR5DjM3FVx7adDdJ2Np3ovYj2jC1V8QKI/edit#gid=1615581383)This file is a python-generated document of the field names, field types, coordinate systems, and data locations within the Final database for each feature class, table, and relationship class.
 
-UMOS Feature classes and application-specific Fields to Search described in this [Google Sheet] (https://docs.google.com/spreadsheets/d/1aYDaH9TQ3r7e_d46qhRwcOL0ljJx8xdtRN1vr7vqZfg/edit#gid=0)
+Popup Information for the web feature classes and application-specific Fields to Search described in this [Google Sheet] (https://docs.google.com/spreadsheets/d/1aYDaH9TQ3r7e_d46qhRwcOL0ljJx8xdtRN1vr7vqZfg/edit#gid=0)
 
 UMOS layer: I changed the following fields to Title case (they were all uppercase): Site_Name, Type, Production, Dep_Size, Ore_Minerals, Mining District, County. I also converted abbreviations to full words for the webpopups (i.e. Type Ind. Min. was converted to Industrial Mineral). "UNIDENTIFIED" values in the Commodity field were changed to Title case. 
 Once the data is given to web services we added two fields. The first one added was Prod_Value_symbol, an integer field that mimics the Production field.
