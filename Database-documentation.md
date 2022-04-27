@@ -14,7 +14,7 @@
 
 **Schema** for web layers and ETL procedures described in this [Google Sheet](https://docs.google.com/spreadsheets/d/1mJIx_yclLwMlTqrzM53cfnFXS2OCZylKVCjAWy5VvC0/edit?usp=sharing)
 
-**Attachments **- the Mining Districts each have an attached PDF (shown in web popup)
+**Attachments** - the Mining Districts each have an attached PDF (shown in web popup)
 
 Industrial Minerals layers each have an attached PDF that provides layer information (shown in web popup)
 
