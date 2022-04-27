@@ -14,6 +14,8 @@ Popup Information for the web feature classes and application-specific Fields to
 
 Schema for web layers and ETL procedures described in this [Google Sheet](https://docs.google.com/spreadsheets/d/1mJIx_yclLwMlTqrzM53cfnFXS2OCZylKVCjAWy5VvC0/edit?usp=sharing)
 
+Industrial Minerals layers each have a linked PDF that provides layer information
+
 
 
 
