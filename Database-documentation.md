@@ -13,14 +13,10 @@ Database schema is documented [here.](https://docs.google.com/spreadsheets/d/1R1
 
 Popup Information for the web feature classes and application-specific Fields to Search described in this [Google Sheet] (https://docs.google.com/spreadsheets/d/1aYDaH9TQ3r7e_d46qhRwcOL0ljJx8xdtRN1vr7vqZfg/edit#gid=0)
 
-UMOS layer: I changed the following fields to Title case (they were all uppercase): Site_Name, Type, Production, Dep_Size, Ore_Minerals, Mining District, County. I also converted abbreviations to full words for the webpopups (i.e. Type Ind. Min. was converted to Industrial Mineral). "UNIDENTIFIED" values in the Commodity field were changed to Title case. 
-Once the data is given to web services we added two fields. The first one added was Prod_Value_symbol, an integer field that mimics the Production field.
-The second field added - Type_Value_symbol, is an integer field that mimics the Type field. Where symbol label is not specified for Type_Value_symbol, we used the Type field value. See linked google doc for information about these two fields.
+Schema for web layers and ETL procedures described in this [Google Sheet](https://docs.google.com/spreadsheets/d/1mJIx_yclLwMlTqrzM53cfnFXS2OCZylKVCjAWy5VvC0/edit?usp=sharing)
 
 https://docs.google.com/spreadsheets/d/1mJIx_yclLwMlTqrzM53cfnFXS2OCZylKVCjAWy5VvC0/edit?usp=sharing
 
-
-Industrial Mineral Layers: Add field named "Commodity" with the commodity name in the field (i.e. Silica)
 
 Attachments - the Mining Districts each have an attached PDF
 
