@@ -10,17 +10,17 @@
 # 2. Schema
 
 
-Popup Information for the web feature classes and application-specific Fields to Search described in this [Google Sheet](https://docs.google.com/spreadsheets/d/1aYDaH9TQ3r7e_d46qhRwcOL0ljJx8xdtRN1vr7vqZfg/edit#gid=0)
+**Popup Information** for the web feature classes and application-specific Fields to Search described in this [Google Sheet](https://docs.google.com/spreadsheets/d/1aYDaH9TQ3r7e_d46qhRwcOL0ljJx8xdtRN1vr7vqZfg/edit#gid=0)
 
-Schema for web layers and ETL procedures described in this [Google Sheet](https://docs.google.com/spreadsheets/d/1mJIx_yclLwMlTqrzM53cfnFXS2OCZylKVCjAWy5VvC0/edit?usp=sharing)
+**Schema** for web layers and ETL procedures described in this [Google Sheet](https://docs.google.com/spreadsheets/d/1mJIx_yclLwMlTqrzM53cfnFXS2OCZylKVCjAWy5VvC0/edit?usp=sharing)
 
-Attachments - the Mining Districts each have an attached PDF (shown in web popup)
+**Attachments **- the Mining Districts each have an attached PDF (shown in web popup)
 
 Industrial Minerals layers each have an attached PDF that provides layer information (shown in web popup)
 
-Relationship classes: Mining Districts related to miningdistrict_photos : primary key: District to foreign key: mining_district - One to many, relationship ID 0 (the 0 indicates the order the relationships were built in the geodatabase. The next relationship built would have an ID of 1. Each time a relationship is rebuilt in the geodatabase, they MUST be built in the same exact order)
+**Relationship classes**- Mining Districts related to miningdistrict_photos : primary key: District to foreign key: mining_district - One to many, relationship ID 0 (the 0 indicates the order the relationships were built in the geodatabase. The next relationship built would have an ID of 1. Each time a relationship is rebuilt in the geodatabase, they MUST be built in the same exact order)
 
-Related data: the BLM WSA Mineral Land Assessment layer has a URL field that redirects to PDFs
+**Related data** - the BLM WSA Mineral Land Assessment layer has a URL field that redirects to PDFs
 
 Domains: None
 
