@@ -18,7 +18,7 @@
 
 Industrial Minerals layers each have an attached PDF that provides layer information (shown in web popup)
 
-**Relationship classes**- Mining Districts related to miningdistrict_photos : primary key: District to foreign key: mining_district - One to many, relationship ID 0 (the 0 indicates the order the relationships were built in the geodatabase. The next relationship built would have an ID of 1. Each time a relationship is rebuilt in the geodatabase, they MUST be built in the same exact order)
+**Relationship classes** - Mining Districts related to miningdistrict_photos : primary key: District to foreign key: mining_district - One to many, relationship ID 0 (the 0 indicates the order the relationships were built in the geodatabase. The next relationship built would have an ID of 1. Each time a relationship is rebuilt in the geodatabase, they MUST be built in the same exact order)
 
 **Related data** - the BLM WSA Mineral Land Assessment layer has a URL field that redirects to PDFs
 
