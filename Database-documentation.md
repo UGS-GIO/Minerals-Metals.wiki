@@ -16,7 +16,8 @@
 
 **Attachments** - the Mining Districts each have an attached PDF (shown in web popup)
 
-Industrial Minerals layers each have an attached PDF that provides layer information (shown in web popup)
+Industrial Minerals layers each have an a linked PDF that provides layer information (shown in web popup). The linked PDF is located at \\ugspub.nr.utah.gov\Sites\WWWROOT\UGSPub\publications\blm_mineral_resources
+NOTE: The Potash IM PDF was used for both Potash and Alunite as per Andrew
 
 **Relationship classes** - Mining Districts related to miningdistrict_photos : primary key: District to foreign key: mining_district - One to many, relationship ID 0 (the 0 indicates the order the relationships were built in the geodatabase. The next relationship built would have an ID of 1. Each time a relationship is rebuilt in the geodatabase, they MUST be built in the same exact order)
 
