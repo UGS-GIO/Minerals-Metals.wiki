@@ -26,7 +26,7 @@ Domains: None
 
 Subtypes: None
 
-REST endpoint schema: https://lucid.app/lucidchart/38d2a2ec-ea52-4fa6-a73f-50033486a589/edit?viewport_loc=-734%2C-525%2C2763%2C1388%2C0_0&invitationId=inv_76115a74-e4b3-4377-b220-38c0e35accaf
+**REST endpoint schema** https://lucid.app/lucidchart/38d2a2ec-ea52-4fa6-a73f-50033486a589/edit?viewport_loc=-734%2C-525%2C2763%2C1388%2C0_0&invitationId=inv_76115a74-e4b3-4377-b220-38c0e35accaf
 
 
 
